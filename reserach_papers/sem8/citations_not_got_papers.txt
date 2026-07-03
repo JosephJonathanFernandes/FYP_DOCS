@@ -26,3 +26,8 @@
 
 ***
 
+
+Elakkiya, R., & Natarajan, B. (2021). "ISL-CSLTR: Indian Sign Language dataset for continuous sign language translation and recognition."
+
+Link: Mendeley Data
+
