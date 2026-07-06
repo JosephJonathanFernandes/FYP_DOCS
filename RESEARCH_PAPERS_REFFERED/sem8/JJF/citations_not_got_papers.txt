@@ -6,14 +6,9 @@
 **2. Low-Resource Machine Translation (Provided by you)**
 > Zhang, X., & Duh, K. (2024). Improving Sign Language Gloss Translation with Low-Resource Machine Translation Techniques. *Machine Translation: Technologies and Applications*, 219–246. https://doi.org/10.1007/978-3-031-47362-3_9
 
-**3. MediaPipe Holistic for Real-Time Inference**
-> Halder, A., & Tayade, A. (2021). Real-Time Video-based Sign Language Recognition Using Multi-Modal Landmark Extraction with MediaPipe Holistic. *International Journal of Computer Applications*, 174-180. 
 
 **4. Connectionist Temporal Classification (CTC)**
 > Graves, A., Fernández, S., Gomez, F., & Schmidhuber, J. (2006). Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks. *Proceedings of the 23rd International Conference on Machine Learning (ICML '06)*, 369–376. https://doi.org/10.1145/1143844.1143891
-
-**5. Skeleton-Based Data Augmentation (Alternative to GANs)**
-> Liu, Y., et al. (2023). Enhancing Human Action Recognition with 3D Skeleton Data: A Comprehensive Study of Deep Learning and Data Augmentation. *2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)*, 1-5.
 
 **6. Movement Epenthesis & Transition States**
 > Cooper, H., Ong, E. J., Pugeault, N., & Bowden, R. (2012). Sign Language Recognition using Sub-Units. *Journal of Machine Learning Research (JMLR)*, 13, 2205–2231.
