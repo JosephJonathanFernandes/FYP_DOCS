@@ -1,18 +1,10 @@
 
 
-**1. Sign Language Transformers (Provided by you)**
-> Camgoz, N. C., Koller, O., Hadfield, S., & Bowden, R. (2020). Sign Language Transformers: Joint End-to-End Sign Language Recognition and Translation. *2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 10020–10030. https://doi.org/10.1109/cvpr42600.2020.01004
-
-**2. Low-Resource Machine Translation (Provided by you)**
-> Zhang, X., & Duh, K. (2024). Improving Sign Language Gloss Translation with Low-Resource Machine Translation Techniques. *Machine Translation: Technologies and Applications*, 219–246. https://doi.org/10.1007/978-3-031-47362-3_9
-
-
 **7. HDF5 / Data Management for Deep Learning**
 Boehm, Matthias & Kumar, Arun & Yang, Jun. (2019). Data Management in Machine Learning Systems. Synthesis Lectures on Data Management. 14. 1-173. 10.2200/S00895ED1V01Y201901DTM057. 
 
 **8. BiGRU Sequence Modeling (Low Latency / Edge)**
 > Bhiri, N. M., Ameur, S., Jegham, I., Alouani, I., & Khalifa, A. B. (2024). A Deep CNN-BiGRU Network for Multi-stream Hand Gesture Recognition Framework. *2024 10th International Conference on Control, Decision and Information Technologies (CoDIT)*, 893-898. https://doi.org/10.1109/CoDIT62066.2024.10708341
-
 
 
 R, Elakkiya; B, NATARAJAN (2021), “ISL-CSLTR: Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition”, Mendeley Data, V1, doi: 10.17632/kcmpdxky7p.1
