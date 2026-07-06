@@ -7,22 +7,12 @@
 > Zhang, X., & Duh, K. (2024). Improving Sign Language Gloss Translation with Low-Resource Machine Translation Techniques. *Machine Translation: Technologies and Applications*, 219–246. https://doi.org/10.1007/978-3-031-47362-3_9
 
 
-**4. Connectionist Temporal Classification (CTC)**
-> Graves, A., Fernández, S., Gomez, F., & Schmidhuber, J. (2006). Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks. *Proceedings of the 23rd International Conference on Machine Learning (ICML '06)*, 369–376. https://doi.org/10.1145/1143844.1143891
-
-**6. Movement Epenthesis & Transition States**
-> Cooper, H., Ong, E. J., Pugeault, N., & Bowden, R. (2012). Sign Language Recognition using Sub-Units. *Journal of Machine Learning Research (JMLR)*, 13, 2205–2231.
-
 **7. HDF5 / Data Management for Deep Learning**
-> Boehm, M., Kumar, A., & Yang, J. (2019). Data Management in Machine Learning Systems. *Synthesis Lectures on Data Management*, 11(1), 1-173. https://doi.org/10.2200/S00921ED1V01Y201905DTM058
+Boehm, Matthias & Kumar, Arun & Yang, Jun. (2019). Data Management in Machine Learning Systems. Synthesis Lectures on Data Management. 14. 1-173. 10.2200/S00895ED1V01Y201901DTM057. 
 
 **8. BiGRU Sequence Modeling (Low Latency / Edge)**
 > Bhiri, N. M., Ameur, S., Jegham, I., Alouani, I., & Khalifa, A. B. (2024). A Deep CNN-BiGRU Network for Multi-stream Hand Gesture Recognition Framework. *2024 10th International Conference on Control, Decision and Information Technologies (CoDIT)*, 893-898. https://doi.org/10.1109/CoDIT62066.2024.10708341
 
-***
 
 
-Elakkiya, R., & Natarajan, B. (2021). "ISL-CSLTR: Indian Sign Language dataset for continuous sign language translation and recognition."
-
-Link: Mendeley Data
-
+R, Elakkiya; B, NATARAJAN (2021), “ISL-CSLTR: Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition”, Mendeley Data, V1, doi: 10.17632/kcmpdxky7p.1
