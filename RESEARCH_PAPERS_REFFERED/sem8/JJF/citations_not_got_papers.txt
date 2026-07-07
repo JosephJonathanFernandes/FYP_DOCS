@@ -1,9 +1,0 @@
-
-
-
-
-**8. BiGRU Sequence Modeling (Low Latency / Edge)**
-> Bhiri, N. M., Ameur, S., Jegham, I., Alouani, I., & Khalifa, A. B. (2024). A Deep CNN-BiGRU Network for Multi-stream Hand Gesture Recognition Framework. *2024 10th International Conference on Control, Decision and Information Technologies (CoDIT)*, 893-898. https://doi.org/10.1109/CoDIT62066.2024.10708341
-
-
-R, Elakkiya; B, NATARAJAN (2021), “ISL-CSLTR: Indian Sign Language Dataset for Continuous Sign Language Translation and Recognition”, Mendeley Data, V1, doi: 10.17632/kcmpdxky7p.1
