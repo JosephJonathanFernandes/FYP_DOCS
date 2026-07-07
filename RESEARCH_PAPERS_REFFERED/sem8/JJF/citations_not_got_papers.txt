@@ -1,7 +1,6 @@
 
 
-**7. HDF5 / Data Management for Deep Learning**
-Boehm, Matthias & Kumar, Arun & Yang, Jun. (2019). Data Management in Machine Learning Systems. Synthesis Lectures on Data Management. 14. 1-173. 10.2200/S00895ED1V01Y201901DTM057. 
+
 
 **8. BiGRU Sequence Modeling (Low Latency / Edge)**
 > Bhiri, N. M., Ameur, S., Jegham, I., Alouani, I., & Khalifa, A. B. (2024). A Deep CNN-BiGRU Network for Multi-stream Hand Gesture Recognition Framework. *2024 10th International Conference on Control, Decision and Information Technologies (CoDIT)*, 893-898. https://doi.org/10.1109/CoDIT62066.2024.10708341
