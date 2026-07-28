@@ -1,0 +1,30 @@
+# ISL Sign-to-Text — Python Dependencies
+# CPU-optimized (Intel Iris Xe / any modern CPU)
+# Python 3.10+ required
+
+# Core deep learning
+torch>=2.0.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Computer vision
+opencv-python>=4.8.0
+
+# Landmark extraction (Tasks API)
+mediapipe>=0.10.0
+h5py>=3.0.0
+
+# ONNX inference + export
+onnxruntime>=1.16.0
+onnx>=1.14.0
+onnxscript>=0.1.0
+
+# Scientific computing (augmentation, filtering)
+scipy>=1.11.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# System process & resource monitoring
+psutil>=5.9.0

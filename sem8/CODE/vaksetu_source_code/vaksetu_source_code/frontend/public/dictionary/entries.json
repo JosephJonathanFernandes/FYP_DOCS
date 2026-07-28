@@ -1,0 +1,544 @@
+[
+  {
+    "id": "0",
+    "query": "0",
+    "translation": "Zero",
+    "signVideoUrl": "/Glosses/Videos/assets/0.mp4",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "1",
+    "query": "1",
+    "translation": "One",
+    "signVideoUrl": "/Glosses/Videos/assets/1.mkv",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "2",
+    "query": "2",
+    "translation": "Two",
+    "signVideoUrl": "/Glosses/Videos/assets/2.mp4",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "3",
+    "query": "3",
+    "translation": "Three",
+    "signVideoUrl": "/Glosses/Videos/assets/3.mp4",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "img-4",
+    "query": "4",
+    "translation": "Four",
+    "signImageUrl": "/Glosses/4.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/4.mp4"
+  },
+  {
+    "id": "img-5",
+    "query": "5",
+    "translation": "Five",
+    "signImageUrl": "/Glosses/5.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/5.mp4"
+  },
+  {
+    "id": "img-6",
+    "query": "6",
+    "translation": "Six",
+    "signImageUrl": "/Glosses/6.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/6.mp4"
+  },
+  {
+    "id": "img-7",
+    "query": "7",
+    "translation": "Seven",
+    "signImageUrl": "/Glosses/7.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/7.mp4"
+  },
+  {
+    "id": "img-8",
+    "query": "8",
+    "translation": "Eight",
+    "signImageUrl": "/Glosses/8.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/8.mp4"
+  },
+  {
+    "id": "img-9",
+    "query": "9",
+    "translation": "Nine",
+    "signImageUrl": "/Glosses/9.jpg",
+    "tags": [
+      "numbers"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/9.mp4"
+  },
+  {
+    "id": "a",
+    "query": "A",
+    "translation": "A",
+    "signVideoUrl": "/Glosses/Videos/assets/A.mp4",
+    "tags": [
+      "alphabet"
+    ]
+  },
+  {
+    "id": "b",
+    "query": "B",
+    "translation": "B",
+    "signVideoUrl": "/Glosses/Videos/assets/B.mp4",
+    "tags": [
+      "alphabet"
+    ]
+  },
+  {
+    "id": "c",
+    "query": "C",
+    "translation": "C",
+    "signVideoUrl": "/Glosses/Videos/assets/C.mp4",
+    "tags": [
+      "alphabet"
+    ]
+  },
+  {
+    "id": "img-d",
+    "query": "D",
+    "translation": "D",
+    "signImageUrl": "/Glosses/D.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/D.mp4"
+  },
+  {
+    "id": "img-e",
+    "query": "E",
+    "translation": "E",
+    "signImageUrl": "/Glosses/E.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/E.mp4"
+  },
+  {
+    "id": "img-f",
+    "query": "F",
+    "translation": "F",
+    "signImageUrl": "/Glosses/F.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/F.mp4"
+  },
+  {
+    "id": "img-g",
+    "query": "G",
+    "translation": "G",
+    "signImageUrl": "/Glosses/G.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/G.mp4"
+  },
+  {
+    "id": "img-h",
+    "query": "H",
+    "translation": "H",
+    "signImageUrl": "/Glosses/H.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/H.mp4"
+  },
+  {
+    "id": "img-i",
+    "query": "I",
+    "translation": "I",
+    "signImageUrl": "/Glosses/I.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/I.mp4"
+  },
+  {
+    "id": "img-j",
+    "query": "J",
+    "translation": "J",
+    "signImageUrl": "/Glosses/J.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/J.mp4"
+  },
+  {
+    "id": "img-k",
+    "query": "K",
+    "translation": "K",
+    "signImageUrl": "/Glosses/K.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/K.mp4"
+  },
+  {
+    "id": "img-l",
+    "query": "L",
+    "translation": "L",
+    "signImageUrl": "/Glosses/L.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/L.mp4"
+  },
+  {
+    "id": "img-m",
+    "query": "M",
+    "translation": "M",
+    "signImageUrl": "/Glosses/M.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/M.mp4"
+  },
+  {
+    "id": "img-n",
+    "query": "N",
+    "translation": "N",
+    "signImageUrl": "/Glosses/N.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/N.mp4"
+  },
+  {
+    "id": "img-o",
+    "query": "O",
+    "translation": "O",
+    "signImageUrl": "/Glosses/O.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/O.mp4"
+  },
+  {
+    "id": "img-p",
+    "query": "P",
+    "translation": "P",
+    "signImageUrl": "/Glosses/P.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/P.mp4"
+  },
+  {
+    "id": "img-q",
+    "query": "Q",
+    "translation": "Q",
+    "signImageUrl": "/Glosses/Q.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/Q.mp4"
+  },
+  {
+    "id": "img-r",
+    "query": "R",
+    "translation": "R",
+    "signImageUrl": "/Glosses/R.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/R.mp4"
+  },
+  {
+    "id": "img-s",
+    "query": "S",
+    "translation": "S",
+    "signImageUrl": "/Glosses/S.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/S.mp4"
+  },
+  {
+    "id": "img-t",
+    "query": "T",
+    "translation": "T",
+    "signImageUrl": "/Glosses/T.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/T.mp4"
+  },
+  {
+    "id": "img-u",
+    "query": "U",
+    "translation": "U",
+    "signImageUrl": "/Glosses/U.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/U.mp4"
+  },
+  {
+    "id": "img-v",
+    "query": "V",
+    "translation": "V",
+    "signImageUrl": "/Glosses/V.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/V.mp4"
+  },
+  {
+    "id": "img-w",
+    "query": "W",
+    "translation": "W",
+    "signImageUrl": "/Glosses/W.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/W.mp4"
+  },
+  {
+    "id": "img-x",
+    "query": "X",
+    "translation": "X",
+    "signImageUrl": "/Glosses/X.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/X.mp4"
+  },
+  {
+    "id": "img-y",
+    "query": "Y",
+    "translation": "Y",
+    "signImageUrl": "/Glosses/Y.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/Y.mp4"
+  },
+  {
+    "id": "img-z",
+    "query": "Z",
+    "translation": "Z",
+    "signImageUrl": "/Glosses/Z.jpg",
+    "tags": [
+      "alphabet"
+    ],
+    "signVideoUrl": "/Glosses/Videos/assets/Z.mp4"
+  },
+  {
+    "id": "book",
+    "query": "BOOK",
+    "translation": "Book",
+    "signVideoUrl": "/Glosses/Videos/assets/BOOK.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "bye",
+    "query": "Bye",
+    "translation": "Goodbye",
+    "signVideoUrl": "/Glosses/Videos/assets/BYE.mp4",
+    "tags": [
+      "greetings"
+    ]
+  },
+  {
+    "id": "carry",
+    "query": "CARRY",
+    "translation": "Carry",
+    "signVideoUrl": "/Glosses/Videos/assets/CARRY.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "doctor",
+    "query": "DOCTOR",
+    "translation": "Doctor",
+    "signVideoUrl": "/Glosses/Videos/assets/DOCTOR.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "help",
+    "query": "Help",
+    "translation": "Help",
+    "signVideoUrl": "/Glosses/Videos/assets/HELP.mp4",
+    "tags": [
+      "common"
+    ]
+  },
+  {
+    "id": "him",
+    "query": "HIM",
+    "translation": "Him",
+    "signVideoUrl": "/Glosses/Videos/assets/HIM.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "house",
+    "query": "HOUSE",
+    "translation": "House",
+    "signVideoUrl": "/Glosses/Videos/assets/HOUSE.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "language",
+    "query": "Language",
+    "translation": "Language",
+    "signVideoUrl": "/Glosses/Videos/assets/LANGUAGE.mp4",
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "id": "me",
+    "query": "Me",
+    "translation": "Me",
+    "signVideoUrl": "/Glosses/Videos/assets/ME.mp4",
+    "tags": [
+      "pronouns"
+    ]
+  },
+  {
+    "id": "monday",
+    "query": "MONDAY",
+    "translation": "Monday",
+    "signVideoUrl": "/Glosses/Videos/assets/MONDAY.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "my",
+    "query": "My",
+    "translation": "My",
+    "signVideoUrl": "/Glosses/Videos/assets/MY.mp4",
+    "tags": [
+      "pronouns"
+    ]
+  },
+  {
+    "id": "on",
+    "query": "On",
+    "translation": "On",
+    "signVideoUrl": "/Glosses/Videos/assets/ON.mp4",
+    "tags": [
+      "common"
+    ]
+  },
+  {
+    "id": "pen",
+    "query": "PEN",
+    "translation": "Pen",
+    "signVideoUrl": "/Glosses/Videos/assets/PEN.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "practice",
+    "query": "PRACTICE",
+    "translation": "Practice",
+    "signVideoUrl": "/Glosses/Videos/assets/PRACTICE.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "sign",
+    "query": "SIGN",
+    "translation": "Sign",
+    "signVideoUrl": "/Glosses/Videos/assets/SIGN.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "table",
+    "query": "TABLE",
+    "translation": "Table",
+    "signVideoUrl": "/Glosses/Videos/assets/TABLE.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "together",
+    "query": "TOGETHER",
+    "translation": "Together",
+    "signVideoUrl": "/Glosses/Videos/assets/TOGETHER.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "understand",
+    "query": "UNDERSTAND",
+    "translation": "Understand",
+    "signVideoUrl": "/Glosses/Videos/assets/UNDERSTAND.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "we",
+    "query": "WE",
+    "translation": "We",
+    "signVideoUrl": "/Glosses/Videos/assets/WE.mp4",
+    "tags": [
+      "words"
+    ]
+  },
+  {
+    "id": "what",
+    "query": "What",
+    "translation": "What",
+    "signVideoUrl": "/Glosses/Videos/assets/WHAT.mp4",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "where",
+    "query": "Where",
+    "translation": "Where",
+    "signVideoUrl": "/Glosses/Videos/assets/WHERE.mp4",
+    "tags": [
+      "question"
+    ]
+  }
+]

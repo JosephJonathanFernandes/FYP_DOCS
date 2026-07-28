@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+
+# Processed data & model artifacts
+model_image.pth
+hand_landmarker.task
+face_landmarker.task
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*_metadata.json
+*_quantization_metadata.json
+model_fp32.onnx.data
+
+# Dataset videos (too large for git)
+Dataset/
+augmented_dataset/
+processed/
+pseudo_data/
+processed_negatives/
+processed_del/
+processed_negatives_del/
+dataset.h5
+*.h5
+validation_report.json
+keypoints.csv
+data/tmp*
+
+# Model weights & checkpoints
+adapter_weights/
+ensemble/
+checkpoints/
+generated/
+filtered_synthetic/
+
+# Ignore everything under models/ except the 5 specific model files
+models/*
+!models/model.pth
+!models/model.onnx
+!models/model_int8.onnx
+!models/hand_landmarker.task
+!models/face_landmarker.task
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checking
+.mypy_cache/
+
+# Linting
+.ruff_cache/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+powershell.cmd
+
+# Environment / secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Dependency locks (generated — don't track)
+requirements-lock.txt
+
+# Internal audit artifacts (not for public view)
+.internal/

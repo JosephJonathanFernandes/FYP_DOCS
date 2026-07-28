@@ -1,0 +1,328 @@
+{
+  "one_hand|small_motion|upper_space|unknown": [
+    "0",
+    "3",
+    "9"
+  ],
+  "one_hand|small_motion|neutral_space|pointing": [
+    "1",
+    "e",
+    "female",
+    "i_alphabet",
+    "l",
+    "u"
+  ],
+  "one_hand|small_motion|neutral_space|unknown": [
+    "2",
+    "8",
+    "o",
+    "v"
+  ],
+  "one_hand|small_motion|neutral_space|open_palm": [
+    "4",
+    "5"
+  ],
+  "one_hand|medium_motion|upper_space|unknown": [
+    "6",
+    "famous"
+  ],
+  "one_hand|small_motion|upper_space|pointing": [
+    "7"
+  ],
+  "two_hands|small_motion|neutral_space|unknown": [
+    "a",
+    "b",
+    "g",
+    "s"
+  ],
+  "one_hand|unknown|neutral_space|open_palm": [
+    "alive",
+    "dirty",
+    "new",
+    "small_little",
+    "me",
+    "good_night",
+    "night",
+    "good_evening",
+    "evening",
+    "namaste",
+    "coward",
+    "please",
+    "afraid",
+    "delicious",
+    "handsome",
+    "intelligent",
+    "special",
+    "never"
+  ],
+  "two_hands|unknown|neutral_space|unknown": [
+    "alright",
+    "f",
+    "hard",
+    "long",
+    "wear",
+    "tear",
+    "run",
+    "practise",
+    "climb_up",
+    "climb_down",
+    "break",
+    "cruel",
+    "fat",
+    "funny",
+    "tell",
+    "accessible",
+    "broken",
+    "hardworking"
+  ],
+  "one_hand|large_motion|neutral_space|unknown": [
+    "bad",
+    "young"
+  ],
+  "one_hand|medium_motion|upper_space|open_palm": [
+    "beautiful"
+  ],
+  "two_hands|unknown|upper_space|open_palm": [
+    "big_large",
+    "it",
+    "loud"
+  ],
+  "one_hand|medium_motion|upper_space|pointing": [
+    "blind",
+    "cool",
+    "her",
+    "herself"
+  ],
+  "one_hand|medium_motion|neutral_space|open_palm": [
+    "bye"
+  ],
+  "one_hand|small_motion|upper_space|open_palm": [
+    "c"
+  ],
+  "one_hand|unknown|neutral_space|pointing": [
+    "cheap",
+    "itself",
+    "cancel",
+    "really"
+  ],
+  "one_hand|large_motion|neutral_space|open_palm": [
+    "clean",
+    "expensive"
+  ],
+  "unknown|unknown|neutral_space|unknown": [
+    "cold",
+    "deaf",
+    "strong",
+    "swing",
+    "ancient"
+  ],
+  "one_hand|large_motion|face_near|open_palm": [
+    "curved"
+  ],
+  "two_hands|small_motion|upper_space|pointing": [
+    "d"
+  ],
+  "unknown|unknown|neutral_space|open_palm": [
+    "dead",
+    "flat",
+    "morning",
+    "our",
+    "excited"
+  ],
+  "two_hands|large_motion|neutral_space|open_palm": [
+    "deep",
+    "h",
+    "healthy",
+    "heavy",
+    "hot",
+    "how_are_you",
+    "light",
+    "loose",
+    "narrow",
+    "sign",
+    "soft"
+  ],
+  "two_hands|large_motion|neutral_space|unknown": [
+    "dry",
+    "rich",
+    "we"
+  ],
+  "two_hands|unknown|upper_space|unknown": [
+    "fast",
+    "rest",
+    "soft_speaking"
+  ],
+  "one_hand|unknown|neutral_space|unknown": [
+    "good",
+    "i",
+    "nice",
+    "my",
+    "myself",
+    "good_morning",
+    "hide",
+    "sorry",
+    "jealous",
+    "kind",
+    "polite",
+    "confident"
+  ],
+  "two_hands|unknown|neutral_space|open_palm": [
+    "happy",
+    "sad",
+    "thank_you",
+    "w",
+    "weak",
+    "ourselves",
+    "stand",
+    "chew",
+    "carry",
+    "build",
+    "brush",
+    "welcome",
+    "dangerous",
+    "dim",
+    "equal",
+    "abstract",
+    "natural",
+    "therefore",
+    "partly",
+    "majorly",
+    "already",
+    "above"
+  ],
+  "one_hand|large_motion|upper_space|unknown": [
+    "he",
+    "him",
+    "she"
+  ],
+  "two_hands|medium_motion|upper_space|open_palm": [
+    "hello"
+  ],
+  "two_hands|large_motion|face_near|open_palm": [
+    "high"
+  ],
+  "one_hand|medium_motion|face_near|unknown": [
+    "indian"
+  ],
+  "two_hands|medium_motion|neutral_space|pointing": [
+    "j",
+    "q",
+    "y"
+  ],
+  "two_hands|small_motion|neutral_space|pointing": [
+    "k",
+    "p",
+    "t",
+    "x"
+  ],
+  "two_hands|large_motion|neutral_space|pointing": [
+    "language",
+    "short"
+  ],
+  "one_hand|medium_motion|face_near|open_palm": [
+    "low",
+    "warm"
+  ],
+  "two_hands|small_motion|neutral_space|open_palm": [
+    "m",
+    "n"
+  ],
+  "one_hand|unknown|upper_space|unknown": [
+    "male",
+    "mean",
+    "himself",
+    "his",
+    "yourself",
+    "your",
+    "they_themselves"
+  ],
+  "one_hand|large_motion|upper_space|open_palm": [
+    "old",
+    "shallow"
+  ],
+  "unknown|unknown|upper_space|open_palm": [
+    "pleased",
+    "ugly",
+    "frankly"
+  ],
+  "unknown|unknown|unknown|open_palm": [
+    "poor"
+  ],
+  "unknown|unknown|neutral_space|pointing": [
+    "quiet"
+  ],
+  "two_hands|small_motion|upper_space|open_palm": [
+    "r"
+  ],
+  "two_hands|unknown|unknown|open_palm": [
+    "sick"
+  ],
+  "two_hands|large_motion|upper_space|open_palm": [
+    "slow",
+    "they",
+    "tight"
+  ],
+  "one_hand|unknown|face_near|unknown": [
+    "tall"
+  ],
+  "one_hand|medium_motion|unknown|pointing": [
+    "thick"
+  ],
+  "one_hand|unknown|unknown|unknown": [
+    "thin"
+  ],
+  "two_hands|medium_motion|upper_space|unknown": [
+    "wet"
+  ],
+  "two_hands|large_motion|unknown|open_palm": [
+    "wide"
+  ],
+  "one_hand|medium_motion|neutral_space|unknown": [
+    "you"
+  ],
+  "two_hands|large_motion|upper_space|unknown": [
+    "you_all"
+  ],
+  "two_hands|medium_motion|neutral_space|open_palm": [
+    "z"
+  ],
+  "one_hand|unknown|unknown|open_palm": [
+    "them"
+  ],
+  "one_hand|unknown|face_near|open_palm": [
+    "afternoon",
+    "good_afternoon",
+    "smart"
+  ],
+  "one_hand|unknown|upper_space|open_palm": [
+    "walk",
+    "ignore",
+    "angry",
+    "easy",
+    "better",
+    "cute",
+    "important"
+  ],
+  "one_hand|unknown|upper_space|pointing": [
+    "think",
+    "proud"
+  ],
+  "two_hands|unknown|face_near|open_palm": [
+    "praise",
+    "comfortable"
+  ],
+  "two_hands|unknown|neutral_space|pointing": [
+    "examine",
+    "careful",
+    "often"
+  ],
+  "one_hand|unknown|face_near|pointing": [
+    "dream"
+  ],
+  "two_hands|unknown|unknown|unknown": [
+    "powerful"
+  ],
+  "two_hands|unknown|upper_space|pointing": [
+    "clearly"
+  ]
+}
